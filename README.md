@@ -119,6 +119,10 @@ AI video production pipeline using Remotion. Turns simple prompts into fully pro
 
 ---
 
+### producer-mcp
+
+Connects Claude Code to the Producer MCP server for draft tracks, extensions, and vocal/instrumental separation. Add the audio to an edit after checking the result. The hosted API is metered. [Setup instructions](plugins/producer-mcp/README.md)
+
 ## Installation
 
 ### Add This Marketplace to Claude Code
