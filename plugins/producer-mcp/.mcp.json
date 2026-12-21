@@ -1,0 +1,11 @@
+{
+  "producer": {
+    "command": "uvx",
+    "args": [
+      "mcp-producer@2026.12.15.0"
+    ],
+    "env": {
+      "ACEDATACLOUD_API_TOKEN": "${ACEDATACLOUD_API_TOKEN}"
+    }
+  }
+}

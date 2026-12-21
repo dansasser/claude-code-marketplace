@@ -84,6 +84,23 @@
       },
       "keywords": ["remotion", "video", "youtube", "shorts", "tiktok", "reels", "voiceover", "b-roll", "captions", "krea", "elevenlabs", "whisper"],
       "category": "content-creation"
+    },
+    {
+      "name": "producer-mcp",
+      "source": "./plugins/producer-mcp",
+      "description": "Generate draft audio, extend a track, or separate vocals and accompaniment for video editing with Producer MCP.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Ace Data Cloud",
+        "url": "https://github.com/AceDataCloud/ProducerMCP"
+      },
+      "keywords": [
+        "audio",
+        "video",
+        "stems",
+        "mcp"
+      ],
+      "category": "creative"
     }
   ]
 }
