@@ -182,6 +182,6 @@ MIT License - see [LICENSE](LICENSE)
 
 ## Author
 
-Daniel T Sasser II - [dansasser.me](https://dansasser.me)
+Daniel T Sasser II - [dansasser.blog](https://dansasser.blog)
 
 Part of the [claude-code-marketplace](https://github.com/dansasser/claude-code-marketplace).

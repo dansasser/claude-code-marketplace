@@ -246,7 +246,7 @@ Contributions are welcome! To add a plugin to this marketplace:
 
 - **Issues:** [GitHub Issues](https://github.com/dansasser/claude-code-marketplace/issues)
 - **Contact:** contact@gorombo.com
-- **Website:** [dansasser.me](https://dansasser.me)
+- **Website:** [dansasser.blog](https://dansasser.blog)
 
 ## License
 
